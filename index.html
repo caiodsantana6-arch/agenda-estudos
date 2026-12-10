@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agenda de Estudos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Agenda de Estudos</h1>
+    <p id="resumo" aria-live="polite"></p>
+
+    <form id="form">
+      <label>Tarefa <input id="titulo" required maxlength="100" placeholder="Ex.: Estudar Git"></label>
+      <label>Prazo <input id="prazo" type="date"></label>
+      <button>Adicionar tarefa</button>
+    </form>
+
+    <ul id="lista"></ul>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
